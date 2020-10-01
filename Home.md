@@ -13,6 +13,7 @@ StackEdit extends the standard Markdown syntax by adding extra **Markdown extens
 ## Truffle - CCS Communication Protocol
 
 Truffle is the protocol used in all communication between hardware in CCS.
+> N.B. Truffle is only the working name, tbc.
 
 |                |Value				 |Description                  |
 |----------------|-------------------------------|-----------------------------|
