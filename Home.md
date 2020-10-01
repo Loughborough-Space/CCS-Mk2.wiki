@@ -20,3 +20,5 @@ Truffle is the protocol used in all communication between hardware in CCS.
 
 
 Example payload:	`#<DAT:LP:CC>TEMP:22~LOAD:50~PRESSURE:450#`
+
+> Currently only the data transfer packet has been designed, it will eventually support handshakes and command packets.
