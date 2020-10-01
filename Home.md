@@ -6,6 +6,7 @@ Hi! This is the new centralised location for Chimera Control System MkII documen
 
 ![Control Hardware Overview](https://cdn.lboro.space/dyn/wiki/Control_Hardware_Overview.PNG)
 
+
 # Truffle - CCS Communication Protocol
 
 Truffle is the protocol used in all communication between hardware in CCS.
