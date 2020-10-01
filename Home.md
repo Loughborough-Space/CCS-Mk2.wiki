@@ -1,16 +1,12 @@
 # Welcome to the CCS-Mk2 Wiki!
 
-Hi! I'm your first Markdown file in **StackEdit**. If you want to learn about StackEdit, you can read me. If you want to play with Markdown, you can edit me. Once you have finished with me, you can create new files by opening the **file explorer** on the left corner of the navigation bar.
+Hi! This is the new centralised location for Chimera Control System MkII documentation. It's still in early days, so feel free to contribute and edit!
 
+# Basic Overview
 
-# Markdown extensions
+![Control Hardware Overview](https://cdn.lboro.space/dyn/wiki/Control_Hardware_Overview.PNG)
 
-StackEdit extends the standard Markdown syntax by adding extra **Markdown extensions**, providing you with some nice features.
-
-> **ProTip:** You can disable any **Markdown extension** in the **File properties** dialog.
-
-
-## Truffle - CCS Communication Protocol
+# Truffle - CCS Communication Protocol
 
 Truffle is the protocol used in all communication between hardware in CCS.
 > N.B. Truffle is only the working name, tbc.
