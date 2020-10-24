@@ -16,7 +16,7 @@ Truffle is the protocol used in all communication between hardware in CCS.
 |----------------|-------------------------------|-----------------------------|
 |Start		 |`#`             		 |Start of the payload.        |
 |Header		 |`<DAT:LP:CC>`            	 |Type of payload, sender of the payload, and the intended recipient, each seperated by a single colon. Must be two characters in length. Enclosed by < >.|
-|Data|`TEMPERATURE@22:LOAD@50:PRESSURE@450`|Main content of the payload, label and data seperated by single @ (at sign). Each label-data pair seperated by single : (colon).        |
+|Data|`TEMPERATURE:22~LOAD:50~PRESSURE:450`|Main content of the payload, label and data seperated by single : (at sign). Each label-data pair seperated by single ~ (tilda).        |
 |End		 |`#`				 |End of the payload.
 
 
